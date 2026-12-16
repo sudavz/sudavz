@@ -22,4 +22,4 @@
 - Domain-Driven Design: Keeping core business logic isolated from frameworks, databases, and external delivery mechanisms.
 - Clean Architecture: Structuring systems into decoupled, testable layers with strict dependency flow.
 - Event-Driven Architecture: Using asynchronous queues and event streams (Redis, BullMQ) to separate background jobs from request-response cycles.
-- Testing: Verifying system behavior through comprehensive unit, integration, and contract tests before shipping to production.lucialucia
+- Testing: Verifying system behavior through comprehensive unit, integration, and contract tests before shipping to production.
